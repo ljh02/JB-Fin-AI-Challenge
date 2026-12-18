@@ -2,7 +2,7 @@
 
 **🏆 2026 JB금융그룹 Fin:AI Challenge 입선**
 
-<img src="docs/images/cover.png" width="800" alt="JByond 발표자료 표지">
+<img src="docs/image/cover.png" width="800" alt="JByond 발표자료 표지">
 
 [발표자료 PDF](docs/presentation.pdf)
 
