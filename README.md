@@ -1,6 +1,6 @@
 # 지역 금융 고객의 위험 신호를 모아 AI 에이전트가 판단·검증하는 금융 AI Agent 운영 콘솔 - JByond
 
-**🏆 2026 JB금융그룹 Fin:AI Challenge 입선**
+**🏆 JB금융그룹 Fin:AI Challenge 입선**
 
 <img src="docs/image/cover.png" width="800" alt="JByond 발표자료 표지">
 
